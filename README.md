@@ -1,6 +1,8 @@
 # ⚓ Tidewarden Squad
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--turn--based--tactics--game-0b6fa4)](https://make.fun/competitions/best-turn-based-tactics-game-20261213-1600)
+[![make.fun competition](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/competitions/best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/akuraposo/bot-tactics-v2b/rank.svg)](https://make.fun/competitions/best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/akuraposo/bot-tactics-v2b/reward.svg)](https://make.fun/competitions/best-turn-based-tactics-game-20261213-1600)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
 **Turn-based tactics where the sea takes a turn too.**
